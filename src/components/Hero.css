@@ -151,12 +151,12 @@ h1 {
 
 /* Slideshow styles */
 .slideshow-section {
-  /* span the full viewport width and take remaining height under navbar */
-  width: 100%;
+  width: 100vw;
   position: relative;
   overflow: hidden;
-  min-height: calc(100vh - 76px);
-  margin-left: 0;
+  height: 100vh;
+  min-height: 100vh;
+  margin-left: calc(50% - 50vw);
 }
 
 .slideshow {
@@ -168,6 +168,8 @@ h1 {
 .slide {
   position: absolute;
   inset: 0;
+  width: 100%;
+  height: 100%;
   background-size: cover;
   background-position: center center;
   opacity: 0;
@@ -228,6 +230,7 @@ h1 {
   }
 
   .slideshow-section {
-    min-height: 420px;
+    height: 100svh;
+    min-height: 100svh;
   }
 }

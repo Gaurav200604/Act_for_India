@@ -14,8 +14,8 @@ import AboutPage from './pages/AboutPage';
 function Home() {
   return (
     <>
+      <Hero />
       <main className="page-shell">
-        <Hero />
         <About />
       </main>
       <StatsBanner />

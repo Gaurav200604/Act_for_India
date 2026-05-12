@@ -1,0 +1,154 @@
+.about-panel,
+.contact-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 1.4rem;
+  border-radius: 1.4rem;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(16, 43, 56, 0.08);
+  box-shadow: 0 20px 40px rgba(16, 43, 56, 0.08);
+  backdrop-filter: blur(12px);
+}
+
+.about-panel h2,
+.contact-panel h2 {
+  margin: 0.3rem 0 0;
+  font-size: 1.4rem;
+}
+
+.about-panel p,
+.contact-panel p {
+  margin: 0;
+  max-width: 54ch;
+  color: #516877;
+}
+
+@media (max-width: 760px) {
+  .about-panel,
+  .contact-panel {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* About section (landing) */
+.about-section {
+  padding: 4rem 0 1rem;
+  background: #ffffff;
+}
+
+.about-heading {
+  text-align: left;
+  font-size: clamp(2.2rem, 4vw, 3.4rem);
+  margin: 0 0 2rem;
+  color: #ef5a24;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.about-stack {
+  display: grid;
+  gap: 3.25rem;
+}
+
+.about-card {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.about-card.reverse {
+  grid-template-columns: 0.95fr 1.05fr;
+}
+
+.about-card.reverse .about-copy {
+  order: 2;
+}
+
+.about-card.reverse .about-media {
+  order: 1;
+}
+
+.about-copy {
+  padding-right: 1rem;
+}
+
+.about-copy .eyebrow {
+  margin: 0 0 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #f06a2a;
+}
+
+.about-copy h2 {
+  margin: 0 0 0.9rem;
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  line-height: 1.05;
+  color: #10212b;
+}
+
+.about-copy p {
+  margin: 0 0 1rem;
+  color: #344050;
+  line-height: 1.7;
+  font-size: 1.06rem;
+}
+
+.about-media {
+  min-height: 360px;
+}
+
+.about-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 18px 50px rgba(16, 43, 56, 0.12);
+}
+
+.read-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.5rem;
+  color: #10212b;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid rgba(16, 33, 43, 0.18);
+  border-radius: 999px;
+  padding: 0.9rem 1.25rem;
+}
+
+@media (max-width: 980px) {
+  .about-card,
+  .about-card.reverse {
+    grid-template-columns: 1fr;
+  }
+
+  .about-card.reverse .about-copy,
+  .about-card.reverse .about-media {
+    order: initial;
+  }
+
+  .about-copy {
+    padding-right: 0;
+  }
+
+  .about-media,
+  .about-media img {
+    min-height: 260px;
+  }
+}
+
+@media (max-width: 760px) {
+  .about-section {
+    padding-top: 3rem;
+  }
+}

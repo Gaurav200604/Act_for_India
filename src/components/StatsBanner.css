@@ -1,0 +1,40 @@
+.stats-banner {
+  background: linear-gradient(135deg, #ff7a45 0%, #ff9966 100%);
+  width: 100%;
+  padding: 3rem 2rem;
+}
+
+.stats-banner-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.stats-banner-text {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.6;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+@media (max-width: 980px) {
+  .stats-banner {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .stats-banner-text {
+    font-size: clamp(1.4rem, 3.5vw, 2rem);
+  }
+}
+
+@media (max-width: 760px) {
+  .stats-banner {
+    padding: 2rem 1.25rem;
+  }
+
+  .stats-banner-text {
+    font-size: clamp(1.2rem, 3vw, 1.6rem);
+  }
+}

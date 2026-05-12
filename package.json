@@ -1,0 +1,36 @@
+{
+  "name": "actforindia",
+  "version": "1.0.0",
+  "description": "A modern website for Act for India - Rooted in India, Rising for India",
+  "private": true,
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/ActForIndia.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "social-initiative",
+    "india",
+    "community",
+    "csr",
+    "nonprofit",
+    "react",
+    "vite"
+  ],
+  "author": "Act for India",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.14.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.10"
+  }
+}

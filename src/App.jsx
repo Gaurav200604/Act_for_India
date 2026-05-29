@@ -6,10 +6,11 @@ import About from './components/About';
 import StatsBanner from './components/StatsBanner';
 import ImpactStories from './components/ImpactStories';
 import GetInvolved from './components/GetInvolved';
+import EventShowcase from './components/EventShowcase';
 import Footer from './components/Footer';
 import NewsletterPopup from './components/NewsletterPopup';
-
 import AboutPage from './pages/AboutPage';
+
 
 function Home() {
   return (
@@ -18,6 +19,7 @@ function Home() {
       <main className="page-shell">
         <About />
       </main>
+      <EventShowcase />
       <StatsBanner />
     </>
   );

@@ -34,9 +34,10 @@ export default function Navbar() {
         {/* Navigation Links */}
         <nav className={`nav-links ${menuOpen ? 'open' : ''}`} id="primary-navigation" aria-label="Primary">
           <a href="/#programs" onClick={closeMenu}>Programs</a>
-          <a href="/#team" onClick={closeMenu}>Our Team</a>
-          <a href="/#partnership" onClick={closeMenu}>CSR Partnership</a>
-          <a href="/#volunteer" onClick={closeMenu}>Volunteer & Internship</a>
+          <a href="/#about" onClick={closeMenu}>About Us</a>
+          <a href="/#events" onClick={closeMenu}>Events</a>
+          <a href="/#impact" onClick={closeMenu}>Impact Stories</a>
+         
           <a href="/#donate" className="nav-cta nav-cta-mobile" onClick={closeMenu}>
             Donate
           </a>

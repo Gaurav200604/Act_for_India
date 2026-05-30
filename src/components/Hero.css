@@ -117,6 +117,44 @@ h1 {
   margin-bottom: 1.4rem;
 }
 
+.hero-lead.small {
+  font-size: 1rem;
+  margin-top: 0.6rem;
+}
+
+/* Stats list inside hero overlay */
+.hero-stats-list {
+  margin: 0.8rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.45rem;
+  max-width: 44ch;
+}
+.hero-stats-list li {
+  color: rgba(255,255,255,0.95);
+  font-weight: 600;
+  font-size: 1.02rem;
+  position: relative;
+  padding-left: 1.6rem;
+}
+.hero-stats-list li::before {
+  content: '➔';
+  position: absolute;
+  left: 0;
+  top: 0.05rem;
+  color: #ffd24a;
+  font-weight: 800;
+}
+
+/* Compact variant for hero list */
+.hero-stats-list.compact li {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: rgba(255,255,255,0.95);
+}
+.hero-stats-list.compact { max-width: 36ch; margin-bottom: 0.6rem; }
+
 .hero-read {
   font-family: cursive, 'Segoe Script', 'Brush Script MT', sans-serif;
   font-size: 1.25rem;
@@ -165,6 +203,29 @@ h1 {
   height: 100%;
 }
 
+/* Overlay content shown on top of the first slide */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  padding-left: 6%;
+  pointer-events: none;
+  z-index: 6;
+}
+
+.hero-overlay-inner {
+  max-width: 640px;
+  pointer-events: auto;
+  color: #fff;
+}
+
+.hero-overlay .eyebrow { color: #ffd24a; }
+.hero-overlay .hero-title { color: #fff; }
+.hero-overlay .hero-lead { color: rgba(255,255,255,0.92); }
+.hero-overlay .primary-action { cursor: pointer; }
+.hero-overlay .status-pill { cursor: pointer; }
+
 .slide {
   position: absolute;
   inset: 0;
@@ -174,12 +235,23 @@ h1 {
   background-position: center center;
   opacity: 0;
   transform: scale(1.02);
-  animation: fade 9s linear infinite;
+  /* total cycle = 15s -> each of 3 slides visible ~5s */
+  animation: fade 15s linear infinite;
 }
 
 .slide.s1 { animation-delay: 0s; }
-.slide.s2 { animation-delay: 3s; }
-.slide.s3 { animation-delay: 6s; }
+.slide.s2 { animation-delay: 5s; }
+.slide.s3 { animation-delay: 10s; }
+
+/* darken left side of first slide for better text contrast */
+.slide.s1::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  background: linear-gradient(90deg, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.82) 28%, rgba(0,0,0,0.6) 48%, rgba(0,0,0,0.28) 70%);
+  pointer-events: none;
+}
 
 @keyframes fade {
   0% { opacity: 0; transform: scale(1.02); }
